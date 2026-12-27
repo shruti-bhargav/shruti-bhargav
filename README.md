@@ -1,6 +1,6 @@
 Hi, I’m Shruti Bhargav! 👋
 
-🎓 B.Tech Computer Science Engineering Graduate (2026) from IP University.
+🎓 B.Tech Computer Science Engineering Graduate (2026) from GGSIPU University.
 
 💻 Aspiring Full Stack Developer interested in building responsive and user-friendly web applications.
 
@@ -19,5 +19,5 @@ Hi, I’m Shruti Bhargav! 👋
 
 🤝 Connect With Me
 
-* LinkedIn: [Add your LinkedIn URL]
+* LinkedIn: https://linkedin.com/in/shruti-bhargav17
 * Portfolio: Coming Soon
