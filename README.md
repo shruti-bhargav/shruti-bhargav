@@ -6,8 +6,8 @@ Hi, I’m Shruti Bhargav! 👋
 
 🛠️ Tech Stack
 * Languages: C++, Javascript, SQL, Java
-* Frontend: HTML, CSS, JavaScript, React.js, Next.js
-* Backend: Node.js, Express.js, REST APIs
+* Frontend: HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS
+* Backend: Node.js, Express.js, REST APIs, JSON
 * Database: MySQL, MongoDB
 * Tools: Git, GitHub, Postman, VS Code
 
