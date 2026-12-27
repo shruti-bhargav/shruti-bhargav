@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I’m Shruti Bhargav! 👋
 
-<!--
-**shruti-bhargav/shruti-bhargav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Graduate (2026) from IP University.
 
-Here are some ideas to get you started:
+💻 Aspiring Full Stack Developer interested in building responsive and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tech Stack
+
+* Frontend: HTML, CSS, JavaScript, React.js, Next.js
+* Backend: Node.js, Express.js
+* Database: MySQL, MongoDB
+* Tools: Git, GitHub, Postman, VS Code
+
+🚀 What I’m Working On
+
+* Improving my full-stack development skills.
+* Building and refining web development projects.
+* Exploring modern web technologies.
+
+🤝 Connect With Me
+
+* LinkedIn: [Add your LinkedIn URL]
+* Portfolio: Coming Soon
